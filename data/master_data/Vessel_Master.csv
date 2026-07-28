@@ -1,0 +1,6 @@
+Vessel_ID,Vessel_Name,Operator_ID,Capacity,Deck_Count
+VS001,MV Ocean Star,OP001,6500,12
+VS002,MV Ocean Queen,OP002,7200,13
+VS003,MV Neptune,OP003,6100,11
+VS004,MV Horizon,OP004,6800,12
+VS005,MV Atlantic,OP005,7000,13

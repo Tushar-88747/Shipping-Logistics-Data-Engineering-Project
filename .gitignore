@@ -1,0 +1,19 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Log Files
+logs/*.log
+
+# SQLite Project Files
+*.sqbpro
+
+# OS Files
+.DS_Store
+Thumbs.db
